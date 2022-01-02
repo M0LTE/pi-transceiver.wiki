@@ -6,6 +6,9 @@ Welcome to the pi-transceiver wiki!
 * Not to try to solve everything up front, but instead build a minimally viable product and add features through iteration
 * To work in the open with collaborators
 
+# Block diagram
+https://lucid.app/lucidchart/62197771-ca43-4b99-bc0c-8b60da6e7186/edit?invitationId=inv_fe8584b6-e307-4393-9b44-b183a11df87f
+
 # Bill of Materials
 * Raspberry Pi 4
 * Official 7" touchscreen
