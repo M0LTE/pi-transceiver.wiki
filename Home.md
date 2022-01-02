@@ -20,15 +20,17 @@ Welcome to the pi-transceiver wiki!
 # Software
 * Transceiver as GNU Radio flow graph
 * Custom rig controller service
-** C# .NET 6 worker service
+  * C# .NET 6 worker service
+  * Detect PTT via GPIO
+  * Handle PTT via muting, output sequenced 
 * Custom UI running on the 7" touchscreen
-** HTML5 + WebSockets -> rig controller service (SignalR)
-** Boot straight into Chromium in kiosk (full screen) mode
+  * HTML5 + WebSockets -> rig controller service (SignalR)
+  * Boot straight into Chromium in kiosk (full screen) mode
 
 # V.next:
 * Full duplex cross band VHF/UHF operation for LEO satellites
-** Doppler correction
-** Pass prediction, rotator control
+  * Doppler correction
+  * Pass prediction, rotator control
 * Integrated WSJT-X modes
 * Integrated logger / integration
 * GPS
@@ -41,3 +43,41 @@ Welcome to the pi-transceiver wiki!
 * Back end for hamlib / rigctld
 * FM
 * FreeDV
+
+# Case
+
+Ideally 3D printable
+
+Front dominated by touchscreen
+* a dual USB connector (USB headset, USB tuning knob?)
+* maybe an RJ45 connector for a fist speaker-mic
+* maybe a shutdown button?
+
+Rear
+* Single N/BNC/SMA antenna connector
+* Anderson PowerPole DC input
+* USB
+* PTT (phono)
+* Loop for external PA?
+
+Top
+* Speaker?
+
+Bottom
+* provision for rubber feet
+
+Shape
+* 857D-ish footprint
+* touchscreen tilted back a bit for use on the ground / desk
+
+Internals
+* PCBs are likely to be 100mm x 100mm max, possibly multiple 
+  * expecting an RF board
+  * thinking about including a DC protection board (Gareth Blades' design)
+* PSUs
+  * 5V for Pi (VERY fussy about undervoltage)
+  * 12V for PA
+* Raspberry Pi 4
+* LimeSDR Mini
+* Cooling 
+* Battery?
