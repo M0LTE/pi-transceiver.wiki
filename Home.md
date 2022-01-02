@@ -1,7 +1,7 @@
 Welcome to the pi-transceiver wiki!
 
 # Goals
-* To build an accessibly priced, integrated, portable 2m SSB transceiver, with controls on the front and connectors on the back.
+* To build an accessibly priced, integrated, portable 25-50W 2m SSB transceiver, with controls on the front and connectors on the back.
 * To release a reproducible reference design that anyone can build to use for themselves
 * Not to try to solve everything up front, but instead build a minimally viable product and add features through iteration
 * To work in the open with collaborators
@@ -22,27 +22,11 @@ Welcome to the pi-transceiver wiki!
 * Custom rig controller service
   * C# .NET 6 worker service
   * Detect PTT via GPIO
-  * Handle PTT via muting, output sequenced 
+  * Handle PTT via muting in GNU Radio via message passing
+    * provide sequenced outputs for RX/TX changeover relays via GPIO pins
 * Custom UI running on the 7" touchscreen
   * HTML5 + WebSockets -> rig controller service (SignalR)
   * Boot straight into Chromium in kiosk (full screen) mode
-
-# V.next:
-* Full duplex cross band VHF/UHF operation for LEO satellites
-  * Doppler correction
-  * Pass prediction, rotator control
-* Integrated WSJT-X modes
-* Integrated logger / integration
-* GPS
-* Hardware tuning knob
-* Integrated LiFePO4 battery
-* Tolerate 18V DC input - drill batteries
-* Tolerate abrupt power off
-* Waterfall
-* USB host / TS-2000 emulation / expose USB audio
-* Back end for hamlib / rigctld
-* FM
-* FreeDV
 
 # Case
 
@@ -81,3 +65,21 @@ Internals
 * LimeSDR Mini
 * Cooling 
 * Battery?
+
+# V.next
+This is stuff which would be lovely to have but should be iterated on later since it's not strictly required to meet the original goals.
+* Full duplex cross band VHF/UHF operation for LEO satellites
+  * Doppler correction
+  * Pass prediction, rotator control
+* Integrated WSJT-X modes
+* Integrated logger / integration
+* GPS
+* Hardware tuning knob
+* Integrated LiFePO4 battery
+* Tolerate 18V DC input - drill batteries
+* Tolerate abrupt power off
+* Waterfall
+* USB host / TS-2000 emulation / expose USB audio
+* Back end for hamlib / rigctld
+* FM
+* FreeDV
