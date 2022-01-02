@@ -7,7 +7,7 @@ Welcome to the pi-transceiver wiki!
 * To work in the open with collaborators
 
 # Block diagram
-![image](https://user-images.githubusercontent.com/37816024/147883416-f7078286-54bc-47a3-b8fb-13c19a560d56.png)
+![image](https://user-images.githubusercontent.com/37816024/147885269-a6290add-5e59-4768-b140-572e6e029b55.png)
 
 ([lucidchart](https://lucid.app/lucidchart/62197771-ca43-4b99-bc0c-8b60da6e7186/edit?invitationId=inv_fe8584b6-e307-4393-9b44-b183a11df87f))
 
